@@ -7,4 +7,4 @@
 <repoDescription>
 
 ## License
-This work © 2027 by Charles J McDonald is licensed under CC BY-NC-SA 4.0
+This work © 2027 by Charles J McDonald and is licensed under CC BY-NC-SA 4.0
