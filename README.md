@@ -4,7 +4,7 @@
         date:   2027.01.05.01
      version: 0.1, in development
 
-<<repoDescription>>
+<repoDescription>
 
 ## License
 This work © 2027 by Charles J McDonald is licensed under CC BY-NC-SA 4.0
