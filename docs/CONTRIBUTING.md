@@ -9,4 +9,5 @@ Thank you for your interest in contributing! Whether you are fixing a bug, impro
 - **Submit pull requests:** Fix an open issue or improve docs/tests by forking this repo and creating a branch for development. Include the name of the issue addressed in the name of the branch. Test your changes locally, then submit a PR with your branch.
 - **Ask questions:** Start a discussion or ask on a relevant issue before spending time on large changes.
 
-> Tip: If you are new to this project, look for issues labeled `good first issue` or `help wanted`.
+> [!TIP]:
+> If you are new to this project, look for issues labeled `good first issue` or `help wanted`.
